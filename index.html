@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Política de privacidad de WEBOT IA, el servicio de automatización de conversaciones de Weblock Company LLC.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Política de privacidad | WEBOT IA">
+  <meta property="og:description" content="Conocé cómo WEBOT IA trata y protege los datos personales y la información de las conversaciones.">
+  <meta property="og:url" content="https://webotsoftware.com/politica-de-privacidad/">
+  <title>Política de privacidad | WEBOT IA</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b13;
+      --panel: #101827;
+      --panel-soft: #0d1421;
+      --line: rgba(148, 163, 184, .17);
+      --text: #edf4ff;
+      --muted: #a8b5c9;
+      --blue: #168bff;
+      --cyan: #20d5ff;
+      --accent-soft: rgba(32, 213, 255, .11);
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(850px 420px at 85% -10%, rgba(22,139,255,.18), transparent 65%),
+        radial-gradient(700px 360px at -10% 15%, rgba(32,213,255,.09), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #68caff; text-decoration: none; }
+    a:hover { color: #a4e5ff; text-decoration: underline; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      border-bottom: 1px solid var(--line);
+      background: rgba(7, 11, 19, .86);
+      backdrop-filter: blur(16px);
+    }
+    .topbar-inner {
+      width: min(var(--max), calc(100% - 40px)); margin: auto;
+      min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--text); font-weight: 850; letter-spacing: .19em; font-size: 15px; }
+    .brand:hover { text-decoration: none; }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 11px;
+      display: grid; place-items: center;
+      color: white; font-size: 15px; font-weight: 900; letter-spacing: -.06em;
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      box-shadow: 0 7px 24px rgba(22,139,255,.26);
+    }
+    .top-link { color: var(--muted); font-size: 13px; font-weight: 650; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: auto; }
+    .hero { padding: 76px 0 42px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      color: #8edfff; text-transform: uppercase; letter-spacing: .16em;
+      font-size: 11px; font-weight: 800;
+    }
+    .eyebrow::before { content: ""; width: 23px; height: 2px; background: var(--cyan); border-radius: 2px; }
+    h1 { margin: 17px 0 15px; max-width: 800px; font-size: clamp(35px, 5.5vw, 57px); line-height: 1.08; letter-spacing: -.045em; }
+    .gradient { background: linear-gradient(100deg, #fff 15%, #8edfff 75%, #38a9ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .intro { max-width: 760px; color: var(--muted); font-size: 17px; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+    .meta-pill { border: 1px solid var(--line); background: rgba(16,24,39,.72); padding: 7px 12px; border-radius: 999px; color: #c2cede; font-size: 12px; }
+    .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 26px; align-items: start; padding: 10px 0 80px; }
+    .toc { position: sticky; top: 92px; border: 1px solid var(--line); border-radius: 18px; padding: 19px; background: rgba(16,24,39,.72); }
+    .toc-title { color: #dbeafe; font-size: 11px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 12px; }
+    .toc a { display: block; padding: 7px 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
+    .toc a:hover { color: #8edfff; text-decoration: none; }
+    .content { min-width: 0; }
+    .notice {
+      border: 1px solid rgba(32,213,255,.24); background: var(--accent-soft);
+      border-radius: 16px; padding: 17px 19px; margin-bottom: 17px; color: #d8f5ff; font-size: 14px;
+    }
+    section {
+      scroll-margin-top: 90px;
+      border: 1px solid var(--line); border-radius: 18px;
+      background: linear-gradient(145deg, rgba(16,24,39,.96), rgba(11,18,30,.96));
+      padding: 26px 28px; margin-bottom: 14px;
+    }
+    h2 { font-size: 19px; letter-spacing: -.02em; line-height: 1.35; margin: 0 0 13px; }
+    h3 { font-size: 14px; color: #d9e8fa; margin: 20px 0 7px; }
+    p { margin: 9px 0; color: #c0ccdc; font-size: 14px; }
+    ul { margin: 9px 0 12px; padding-left: 21px; color: #c0ccdc; font-size: 14px; }
+    li { margin: 5px 0; padding-left: 3px; }
+    strong { color: #edf6ff; font-weight: 720; }
+    .subtle { color: #91a1b8; font-size: 12px; }
+    .contact-card { border: 1px solid rgba(22,139,255,.3); background: rgba(22,139,255,.08); border-radius: 13px; padding: 16px; margin-top: 13px; }
+    .contact-card p { margin: 3px 0; }
+    .footer { border-top: 1px solid var(--line); padding: 25px 0 38px; color: #8291a7; font-size: 12px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: 1fr; }
+      .toc { position: static; }
+      .toc nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; }
+      .hero { padding-top: 55px; }
+    }
+    @media (max-width: 520px) {
+      .wrap, .topbar-inner { width: min(100% - 28px, var(--max)); }
+      .topbar-inner { min-height: 62px; }
+      .top-link { font-size: 11px; }
+      .hero { padding-top: 42px; }
+      .intro { font-size: 15px; }
+      section { padding: 21px 18px; }
+      .toc nav { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://webotsoftware.com/" aria-label="WEBOT IA - página principal">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>WEBOT <span style="color:#20d5ff">IA</span></span>
+      </a>
+      <a class="top-link" href="https://webotsoftware.com/">Volver a WEBOT</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="eyebrow">Información y transparencia</div>
+      <h1><span class="gradient">Política de privacidad</span></h1>
+      <p class="intro">Esta política explica cómo WEBOT IA recopila, utiliza, conserva y protege información personal cuando utilizás nuestra plataforma, nuestro sitio web o las integraciones que conectás con el servicio.</p>
+      <div class="meta-row">
+        <span class="meta-pill">Responsable del servicio: Weblock Company LLC</span>
+        <span class="meta-pill">Última actualización: 7 de diciembre de 2026</span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside class="toc" aria-label="Índice de la política">
+        <p class="toc-title">En esta página</p>
+        <nav>
+          <a href="#responsable">1. Responsable</a>
+          <a href="#alcance">2. Alcance</a>
+          <a href="#datos">3. Datos que tratamos</a>
+          <a href="#finalidades">4. Finalidades</a>
+          <a href="#meta">5. Datos de Meta</a>
+          <a href="#ia">6. Inteligencia artificial</a>
+          <a href="#comunicacion">7. Cesiones y proveedores</a>
+          <a href="#conservacion">8. Conservación</a>
+          <a href="#seguridad">9. Seguridad</a>
+          <a href="#derechos">10. Derechos</a>
+          <a href="#eliminacion-de-datos">11. Eliminación de datos</a>
+          <a href="#cookies">12. Cookies y registros</a>
+          <a href="#menores">13. Menores</a>
+          <a href="#cambios">14. Cambios y contacto</a>
+        </nav>
+      </aside>
+
+      <div class="content">
+        <div class="notice"><strong>Resumen:</strong> WEBOT IA es una plataforma de automatización de conversaciones para empresas. Cuando una empresa conecta un canal —por ejemplo, Instagram o WhatsApp—, el servicio trata la información necesaria para recibir, gestionar y responder las consultas de sus clientes.</div>
+
+        <section id="responsable">
+          <h2>1. Responsable del servicio</h2>
+          <p>El servicio WEBOT IA es desarrollado y operado por <strong>Weblock Company LLC</strong> (en adelante, “WEBOT”, “nosotros” o “la empresa”). Sitio web: <a href="https://webotsoftware.com/">https://webotsoftware.com/</a>.</p>
+          <p>Esta política se aplica a la información tratada a través del sitio web, los paneles de gestión, las aplicaciones y las integraciones de WEBOT IA.</p>
+        </section>
+
+        <section id="alcance">
+          <h2>2. Alcance y roles</h2>
+          <p>WEBOT ofrece herramientas para que empresas y profesionales administren conversaciones y automaticen respuestas. En relación con los datos de sus propios clientes y conversaciones, la empresa que contrata y configura WEBOT determina qué información incorpora y para qué utiliza el servicio. Esa empresa debe contar con la base legal correspondiente y brindar a sus clientes la información de privacidad que resulte aplicable.</p>
+          <p>Weblock Company LLC trata esa información para prestar, mantener y proteger el servicio, siguiendo las instrucciones y configuraciones del cliente cuando actúa como proveedor tecnológico. WEBOT también puede tratar datos de cuentas, facturación, soporte y seguridad para sus propios fines operativos y administrativos.</p>
+        </section>
+
+        <section id="datos">
+          <h2>3. Qué datos podemos tratar</h2>
+          <p>Los datos concretos dependen de las funciones que cada empresa habilite y de la información que las personas compartan al comunicarse con ella. Podemos tratar las siguientes categorías:</p>
+          <ul>
+            <li><strong>Datos de cuenta y administración:</strong> nombre, correo electrónico, teléfono, nombre del negocio, identificadores de cuenta, preferencias y datos de configuración.</li>
+            <li><strong>Contenido de conversaciones:</strong> mensajes de texto, consultas, respuestas, archivos o imágenes que el usuario envíe cuando el canal y la función lo permitan.</li>
+            <li><strong>Datos técnicos de mensajería:</strong> identificadores de conversación o mensaje, identificadores de usuario o cuenta del canal, fecha y hora, estado de entrega y otros metadatos necesarios para procesar los eventos.</li>
+            <li><strong>Datos de canales conectados:</strong> identificador y nombre de usuario de la cuenta profesional, identificadores de páginas vinculadas y credenciales técnicas o tokens de acceso necesarios para mantener la conexión.</li>
+            <li><strong>Información del negocio:</strong> catálogos, productos, servicios, precios, horarios, preguntas frecuentes, enlaces, agenda y reglas de atención cargadas por el cliente.</li>
+            <li><strong>Datos de uso y seguridad:</strong> registros técnicos, actividad de acceso, dirección IP, navegador, dispositivo, fecha y hora de las solicitudes, y eventos necesarios para prevenir abusos y diagnosticar errores.</li>
+          </ul>
+          <p>No solicitamos contraseñas de las cuentas personales de Instagram, Facebook o WhatsApp. La conexión con plataformas externas se realiza mediante los mecanismos de autorización que ofrece cada proveedor.</p>
+        </section>
+
+        <section id="finalidades">
+          <h2>4. Para qué utilizamos los datos</h2>
+          <p>Tratamos la información para:</p>
+          <ul>
+            <li>Crear y administrar cuentas, autenticar usuarios y mantener las conexiones que el cliente autoriza.</li>
+            <li>Recibir, organizar, procesar y responder mensajes a través de los canales habilitados.</li>
+            <li>Generar respuestas automatizadas, asistir en la atención y ejecutar funciones configuradas por el negocio, como consultas, turnos o enlaces de pago.</li>
+            <li>Mostrar conversaciones y herramientas de gestión en el panel de WEBOT.</li>
+            <li>Brindar soporte, mantener la plataforma, detectar fallas, prevenir fraude y proteger la seguridad del servicio.</li>
+            <li>Administrar suscripciones, comunicaciones operativas y obligaciones legales.</li>
+            <li>Evaluar el funcionamiento del servicio y producir estadísticas operativas, procurando utilizar información agregada cuando sea posible.</li>
+          </ul>
+          <p>No vendemos datos personales ni utilizamos los mensajes de los clientes de un negocio para crear listas publicitarias propias.</p>
+        </section>
+
+        <section id="meta">
+          <h2>5. Información obtenida mediante Meta (Instagram y Facebook)</h2>
+          <p>Cuando una empresa conecta una cuenta profesional de Instagram o una página de Facebook con WEBOT, y autoriza los permisos correspondientes, podemos recibir datos de la cuenta y eventos de mensajería a través de las interfaces oficiales de Meta.</p>
+          <p>Según los permisos concedidos y la configuración de la integración, esos datos pueden incluir:</p>
+          <ul>
+            <li>Identificadores de la cuenta profesional de Instagram y de la página vinculada.</li>
+            <li>Nombre de usuario y otros datos básicos que Meta permita compartir.</li>
+            <li>Identificadores de las personas que interactúan con la cuenta, identificadores de mensajes y metadatos del evento.</li>
+            <li>Contenido de los mensajes recibidos y las respuestas enviadas desde WEBOT.</li>
+            <li>Tokens de acceso necesarios para operar la integración autorizada.</li>
+          </ul>
+          <p>Utilizamos esta información exclusivamente para habilitar y operar las funciones solicitadas por la empresa que conecta sus cuentas, gestionar conversaciones, mantener la integración, brindar soporte y cumplir obligaciones legales o de seguridad. No vendemos los datos obtenidos a través de Meta ni los utilizamos para fines publicitarios independientes.</p>
+          <p>El uso de datos de Meta también está sujeto a las condiciones y políticas de Meta. La persona o empresa que administra la cuenta conectada puede revocar el acceso desde las herramientas de configuración de Meta. Al desconectar una cuenta, WEBOT deja de utilizar las credenciales de esa conexión para realizar nuevas operaciones, sin perjuicio de los registros que deban conservarse por motivos legítimos o legales.</p>
+        </section>
+
+        <section id="ia">
+          <h2>6. Procesamiento mediante inteligencia artificial</h2>
+          <p>Para generar respuestas y ejecutar funciones de automatización, WEBOT puede enviar el texto de una consulta, junto con el contexto y la información del negocio estrictamente necesarios, a proveedores de modelos de inteligencia artificial integrados en la plataforma. Entre los servicios tecnológicos que pueden utilizarse según la configuración se encuentran modelos de Google Gemini y servicios de acceso a modelos mediante OpenRouter.</p>
+          <p>El contenido se procesa con el fin de generar la respuesta solicitada y operar las funciones habilitadas. Los proveedores externos pueden tratar la información de acuerdo con sus propios términos y políticas. El cliente debe evitar cargar información sensible o innecesaria y debe informar a sus usuarios cuando corresponda que la atención puede incluir sistemas automatizados o inteligencia artificial.</p>
+          <p>Las respuestas generadas por IA pueden contener errores. La empresa que utiliza WEBOT debe revisar la configuración, la información comercial y las respuestas que requieran intervención humana o validación profesional.</p>
+        </section>
+
+        <section id="comunicacion">
+          <h2>7. Cuándo compartimos información</h2>
+          <p>Podemos comunicar datos únicamente cuando sea necesario para prestar el servicio, cumplir una obligación o proteger derechos y seguridad. Los destinatarios pueden incluir:</p>
+          <ul>
+            <li><strong>Plataformas de mensajería:</strong> Meta y los proveedores de los canales que el cliente conecte, para recibir eventos y enviar mensajes autorizados.</li>
+            <li><strong>Proveedores de inteligencia artificial:</strong> servicios de modelos que procesan el contenido necesario para producir respuestas automatizadas.</li>
+            <li><strong>Proveedores de infraestructura:</strong> alojamiento, bases de datos, almacenamiento, monitoreo y seguridad necesarios para operar WEBOT.</li>
+            <li><strong>Proveedores de comunicaciones:</strong> servicios de correo electrónico u otros medios utilizados para notificaciones operativas y soporte.</li>
+            <li><strong>Autoridades y asesores:</strong> cuando exista una obligación legal válida, sea necesario proteger derechos o responder a un procedimiento.</li>
+          </ul>
+          <p>Los proveedores reciben únicamente la información necesaria para la tarea correspondiente y deben utilizarla conforme a sus condiciones contractuales y obligaciones aplicables. Algunos proveedores pueden operar infraestructura fuera de Argentina; por ello, el tratamiento puede implicar transferencias internacionales de datos con las garantías que correspondan.</p>
+          <p>No alquilamos ni vendemos bases de datos personales a terceros.</p>
+        </section>
+
+        <section id="conservacion">
+          <h2>8. Conservación de la información</h2>
+          <p>Conservamos los datos durante el tiempo necesario para prestar el servicio, mantener el historial y las funciones solicitadas por el cliente, atender reclamos, proteger la plataforma y cumplir obligaciones legales o contractuales.</p>
+          <p>Cuando una cuenta se cierra, una integración se desconecta o se recibe una solicitud válida de eliminación, los datos correspondientes se eliminan o se disocian cuando ya no sean necesarios. Podemos conservar información limitada cuando exista una obligación legal, una necesidad legítima de seguridad, la resolución de disputas o la defensa de derechos. Las copias técnicas de respaldo pueden permanecer durante el ciclo ordinario de renovación y eliminación de respaldos.</p>
+        </section>
+
+        <section id="seguridad">
+          <h2>9. Seguridad de la información</h2>
+          <p>Aplicamos medidas técnicas y organizativas razonables para proteger la información contra accesos no autorizados, pérdida, alteración o divulgación. Estas medidas pueden incluir controles de acceso, separación de cuentas de clientes, uso de conexiones seguras, protección de credenciales y monitoreo técnico.</p>
+          <p>Ningún sistema de transmisión o almacenamiento puede garantizar seguridad absoluta. Si se produce un incidente que afecte datos personales, actuaremos conforme a las obligaciones legales aplicables y adoptaremos medidas razonables para limitar sus consecuencias.</p>
+        </section>
+
+        <section id="derechos">
+          <h2>10. Derechos de las personas</h2>
+          <p>Las personas pueden solicitar información sobre sus datos personales y, cuando corresponda, pedir acceso, actualización, rectificación o eliminación. También pueden oponerse o solicitar la limitación de determinados tratamientos cuando la normativa aplicable lo permita.</p>
+          <p>Si tus datos aparecen en conversaciones mantenidas con una empresa que utiliza WEBOT, esa empresa puede ser quien determine el propósito del tratamiento y quien deba responder inicialmente tu solicitud. También podés contactar a Weblock Company LLC para que podamos derivar o gestionar el pedido según nuestro rol y la información disponible.</p>
+          <p>En Argentina, la Ley 25.326 reconoce derechos de acceso, rectificación y supresión de datos personales. La autoridad de control es la Agencia de Acceso a la Información Pública (AAIP). Podés consultar la <a href="https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion" target="_blank" rel="noopener noreferrer">Ley 25.326</a> y la información de la <a href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener noreferrer">AAIP</a>.</p>
+        </section>
+
+        <section id="eliminacion-de-datos">
+          <h2>11. Cómo solicitar la eliminación de datos</h2>
+          <p>Cualquier persona puede solicitar la eliminación de datos personales tratados por WEBOT. Para iniciar el pedido:</p>
+          <ol>
+            <li>Enviá un correo al contacto indicado en la sección 14 con el asunto <strong>“Solicitud de eliminación de datos personales”</strong>.</li>
+            <li>Indicá tu nombre, el negocio o cuenta con la que interactuaste y el canal involucrado (por ejemplo, Instagram o WhatsApp).</li>
+            <li>Describí qué información querés que eliminemos. No envíes contraseñas, tokens ni documentos sensibles por correo.</li>
+            <li>Podremos solicitar información razonable para verificar tu identidad o tu autorización para realizar el pedido.</li>
+          </ol>
+          <p>Si la solicitud se refiere a mensajes que enviaste a un negocio que utiliza WEBOT, también podemos necesitar identificar ese negocio para ubicar los registros correspondientes. Si los datos deben conservarse por una obligación legal o para resolver un reclamo, te informaremos cuando corresponda y limitaremos el tratamiento a ese fin.</p>
+          <p>Para datos vinculados con una cuenta de Instagram o Facebook, también podés quitar la autorización de la aplicación desde la configuración de tu cuenta de Meta. Revocar el acceso impide nuevas operaciones mediante esa conexión, pero no sustituye una solicitud de eliminación de datos que ya hayan sido almacenados.</p>
+        </section>
+
+        <section id="cookies">
+          <h2>12. Cookies y registros técnicos</h2>
+          <p>El sitio y los paneles de WEBOT pueden utilizar tecnologías técnicas necesarias para mantener sesiones, recordar preferencias, proteger el acceso y detectar actividad anómala. También podemos generar registros del servidor para diagnosticar errores, mantener la disponibilidad y prevenir abusos.</p>
+          <p>Si incorporamos cookies o herramientas de análisis no esenciales que requieran información o consentimiento adicional, actualizaremos esta política y habilitaremos los controles que correspondan.</p>
+        </section>
+
+        <section id="menores">
+          <h2>13. Privacidad de menores</h2>
+          <p>WEBOT es una herramienta destinada a empresas y profesionales, no un servicio diseñado específicamente para menores. Las empresas que utilizan la plataforma deben evitar recopilar datos de menores cuando no cuenten con la autorización o base legal necesaria y deben cumplir las normas especiales que correspondan a su actividad.</p>
+        </section>
+
+        <section id="cambios">
+          <h2>14. Cambios en esta política y contacto</h2>
+          <p>Podemos actualizar esta política para reflejar cambios en WEBOT, sus integraciones, los proveedores tecnológicos o las obligaciones legales. Publicaremos la versión vigente en esta página e indicaremos la fecha de su última actualización. Cuando un cambio sea relevante, podremos comunicarlo por los canales disponibles.</p>
+          <div class="contact-card">
+            <p><strong>Responsable:</strong> Weblock Company LLC</p>
+            <p><strong>Servicio:</strong> WEBOT IA</p>
+            <p><strong>Correo para privacidad y eliminación de datos:</strong> <a href="mailto:info@webotsoftware.com">info@webotsoftware.com</a></p>
+            <p><strong>Sitio web:</strong> <a href="https://webotsoftware.com/">webotsoftware.com</a></p>
+          </div>
+          <p class="subtle">Última actualización: 7 de diciembre de 2026.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Weblock Company LLC. Todos los derechos reservados.</span>
+      <a href="https://webotsoftware.com/">WEBOT IA</a>
+    </div>
+  </footer>
+</body>
+</html>
